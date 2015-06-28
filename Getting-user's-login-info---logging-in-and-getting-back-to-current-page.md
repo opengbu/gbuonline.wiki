@@ -9,9 +9,9 @@
 2) To get value of a session variable use $this->session->userdata("variable_name");<br />
 3) These values are set after login (otherwise session variables wont exist)<br />
 
-loggedin :1 (to check if logged in)
-user_name: user name
-type:
-admin :(us) - create/modify schools,events,other users and APPROVE blogs.
-user :general users - can add events.
-student :can register hostel complaints and post blogs which will be approved by admin. (Cannot see admin panel at all).
+`loggedin :1 (to check if logged in)`
+`user_name: user name`
+`type:`
+`admin :(us) - create/modify schools,events,other users and APPROVE blogs.`
+`user :general users - can add events.`
+`student :can register hostel complaints and post blogs which will be approved by admin. (Cannot see admin panel at all).`
