@@ -15,5 +15,8 @@
 `type:`<br />
 `admin :(us) - create/modify schools,events,other users and APPROVE blogs.`<br />
 `user :general users - can add events.`<br />
+
+### New user types can be created if anyone needs them.
+### After activating session library we can use this code directly in our views
 `student :can register hostel complaints and post blogs which will be approved by admin. (Cannot see admin panel at all).`
 <br />
