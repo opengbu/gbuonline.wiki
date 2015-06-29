@@ -20,5 +20,5 @@
 
 ***
 
-**New user types can be created if anyone needs them.**
+**New user types can be created if anyone needs them.**<br />
 **After activating session library we can use this code directly in our views**
