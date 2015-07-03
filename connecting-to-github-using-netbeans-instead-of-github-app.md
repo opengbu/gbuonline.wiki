@@ -10,6 +10,6 @@ Since all of us have netbeans installed, This might help<br />
 6 . Next (It will choose master) ... Finish <br />
 7 It will say clone completed. create a project from these sources<br />
 8. Click yes and Select php project **from exising source**<br />
-9. Select ** C://wamp/www/gbuonline **<br />
-10 **IMPORTANT** ** CHECK Put netbeans metadata in seperate direcory ** Then OK<br /><br />
+9. Select **C://wamp/www/gbuonline**<br />
+10 **IMPORTANT** **CHECK Put netbeans metadata in seperate direcory** Then OK<br /><br />
 **The last step is needed even if you use github app or git commands**<br />
