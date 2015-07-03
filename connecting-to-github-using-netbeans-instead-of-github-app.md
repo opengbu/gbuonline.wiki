@@ -1,6 +1,5 @@
-At home we dont have massive bandwidth. <br />
-I saw netbeans also comes with git.<br />
-Since all of us have netbeans installed, This might help<br />
+At home we dont have massive bandwidth.I saw netbeans also comes with git.<br />
+Since all of us have netbeans installed, this post might help<br />
 <br />
 1. Open netbeans, (do not click on any project, otherwise restart it)<br />
 2. go to team -> git -> clone<br />
