@@ -1,4 +1,4 @@
-|Topic|Name|Date|
+|Topic|Instructor|Date|
 |:-:|:-:|:-:|
 |HTML|Shobhit Sharma|Monday, 2-Nov|
 |CSS|Vasudev Yadav|Monday, 2-Nov|
