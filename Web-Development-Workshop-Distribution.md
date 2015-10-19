@@ -7,5 +7,6 @@
 |MySQL DB Connectivity|Bhawesh Chandola|Monday, 02-Nov|8:30 to 9:30 &nbsp; AND &nbsp; 5:30 to 6:30|
 |Examples|Sarthak + Shobhit|Tuesday, 03-Nov|8:30 to 9:30 &nbsp; AND &nbsp; 5:30 to 6:30|
 |JavaScript|Rajat Saxena|Wednesday, 04-Nov|8:30 to 9:30 &nbsp; AND &nbsp; 5:30 to 6:30|
-|CodeIgniter Basics|Varun Garg|Thrusday, 05-Nov|8:30 to 9:30 &nbsp; AND &nbsp; 5:30 to 6:30|
-|Extra Day|*|Friday, 06-Nov|8:30 to 9:30 &nbsp; AND &nbsp; 5:30 to 6:30|
+|CodeIgniter|Varun Garg|Thrusday, 05-Nov|8:30 to 9:30 &nbsp; AND &nbsp; 5:30 to 6:30|
+|CodeIgniter|Varun Garg|Friday, 06-Nov|8:30 to 9:30 &nbsp; AND &nbsp; 5:30 to 6:30|
+|Extra Day|*|Saturday, 07-Nov|*
