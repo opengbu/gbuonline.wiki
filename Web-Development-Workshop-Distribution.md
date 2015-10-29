@@ -8,3 +8,5 @@
 |Examples|Sarthak + Shobhit|Saturday, 07-Nov|5:30 to 6:30|
 |JavaScript|Rajat Saxena|Sunday, 08-Nov|9:30 to 12:30|
 |CodeIgniter|Varun Garg|Sunday, 08-Nov|2:30 to 5:30|
+
+Note: Timings are liable to change. This page will be updated accordingly.
