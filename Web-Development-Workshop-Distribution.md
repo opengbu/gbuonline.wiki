@@ -4,7 +4,7 @@
 |CSS|Rajat + Varun|Saturday, 31-Oct|4:30 to 6:30|
 |Wamp + PHP|Sarthak Garg|Sunday, 01-Nov|10:00 to 1:00|
 ||**After Diwali**||
-|PHP (Advanced)|Sarthak Garg|Saturday, 21-Nov|3:00 to 4:00|
+|PHP (Sessions)|Sarthak Garg|Saturday, 21-Nov|3:00 to 4:00|
 |MySQL DB Connectivity|Bhawesh Chandola|Saturday, 21-Nov|4:00 to 5:00|
 ||**January**||
 |Bootstrap|Shobhit Sharma|Saturday, 09-Jan|3:00 to 4:30|
