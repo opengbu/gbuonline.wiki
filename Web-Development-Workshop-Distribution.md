@@ -7,7 +7,7 @@
 |PHP (Sessions)|Sarthak Garg|Wednesday, 09-Dec||
 |MySQL DB Connectivity|Bhawesh Chandola|Wednesday, 09-Dec||
 |Bootstrap|Shobhit Sharma|Wednesday, 09-Dec||
-|Examples|Sarthak + Shobhit|Thrusday, 10-Dec||
+|Examples|Shobhit + Sarthak|Thrusday, 10-Dec||
 |JavaScript|Rajat Saxena|Thrusday, 10-Dec||
 |CodeIgniter|Varun Garg|Friday, 11-Dec||
 
