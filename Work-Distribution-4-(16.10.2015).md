@@ -1,3 +1,5 @@
+**Note:** The order is according to **importane** of work.
+
 |S.No.|Work|Responsibility|
 |:-:|:-:|:-:|
 |1|User/Admin Panel|Varun Garg|
