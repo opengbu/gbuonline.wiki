@@ -1,4 +1,4 @@
-**Note:** The order is according to **importane** of work.
+**Note:** The following order is according to **importance** of work.
 
 |S.No.|Work|Responsibility|
 |:-:|:-:|:-:|
@@ -17,10 +17,10 @@
 |13|Student Chapters|Sarthak Garg|
 |14|Opportunities|Sarthak Garg|
 |15|Contributors|Rajat Saxena|
-|16|Feedback|Rishabh Ahuja|
-|17|TOU|Rishabh Ahuja|
-|18|Vision|Rishabh Ahuja|
-|19|SEO|Rishabh Ahuja|
+|16|SEO|Rishabh Ahuja|
+|17|Feedback|Rishabh Ahuja|
+|18|TOU|Rishabh Ahuja|
+|19|Vision|Rishabh Ahuja|
 |20|Quick Links|Rajat Saxena|
 |21|Downloads|Sarthak Garg|
 |22|Google Groups||
