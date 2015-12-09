@@ -6,9 +6,9 @@
 ||**After End-Sem**||
 |MySQL DB Connectivity|Rajat + Rishabh|Wednesday, 09-Dec|10:30 to 12:30|
 |Bootstrap|Shobhit Sharma|Wednesday, 09-Dec|12:30-1:30|
-|PHP (Sessions)|Sarthak Garg|Wednesday, 10-Dec|10:30 to 11:30|
+|PHP (Sessions)|Sarthak Garg|Thrusday, 10-Dec|10:30 to 11:30|
 |Examples|Sarthak Garg|Thrusday, 10-Dec|11:30 to 12:30|
-|CodeIgniter|Varun Garg|Friday, 10-Dec|2:00 to 5:00|
+|CodeIgniter|Varun Garg|Thrusday, 10-Dec|2:00 to 5:00|
 |JavaScript|Rajat Saxena|Thrusday, 11-Dec||
 |GitHub||Thrusday, 11-Dec||
 
