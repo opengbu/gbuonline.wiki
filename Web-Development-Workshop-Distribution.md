@@ -3,14 +3,15 @@
 |HTML|Shobhit Sharma|Saturday, 31-Oct|3:30 to 4:30|
 |CSS|Rajat + Varun|Saturday, 31-Oct|4:30 to 6:30|
 |Wamp + PHP|Sarthak Garg|Sunday, 01-Nov|10:00 to 1:00|
-||**After End-Sem**||
 |MySQL DB Connectivity|Rajat + Rishabh|Wednesday, 09-Dec|10:30 to 12:30|
 |Bootstrap|Shobhit Sharma|Wednesday, 09-Dec|12:30 to 1:30|
-|PHP (Sessions)||Thrusday, 10-Dec|10:30 to 11:30|
-|Examples||Thrusday, 10-Dec|11:30 to 12:30|
-|CodeIgniter|Varun Garg|Thrusday, 10-Dec|2:00 to 5:00|
-|JavaScript|Rajat Saxena|Friday, 11-Dec||
-|GitHub||Friday, 11-Dec||
+|Examples|Rajat Saxena|Thrusday, 10-Dec|11:30 to 12:30|
+|PHP (Sessions)|Sarthak Garg|Thrusday, 10-Dec|12:30 to 1:30|
+||**Remaining**||
+|CodeIgniter|Varun Garg|Thrusday, 11-Dec|10:30 to 1:30|
+|GitHub|Awasthi Sir|Friday, 11-Dec||
+|JavaScript|Rajat Saxena||
+
 
 
 **Note:** Timings are liable to change. This page will be updated accordingly.
