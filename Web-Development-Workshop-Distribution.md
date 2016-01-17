@@ -10,7 +10,7 @@
 ||**Next Semester**||
 |CodeIgniter|Varun Garg||
 |GitHub|Awasthi Sir||
-|JavaScript|Rajat Saxena||
+|JavaScript|Anyone can volunteer||
 
 
 
