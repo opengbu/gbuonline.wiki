@@ -7,7 +7,7 @@
 |Bootstrap|Shobhit Sharma|Wednesday, 09-Dec|12:30 to 1:30|
 |Examples|Rajat Saxena|Thrusday, 10-Dec|11:30 to 12:30|
 |PHP (Sessions)|Sarthak Garg|Thrusday, 10-Dec|12:30 to 1:30|
-||**Next Semester**||
+||**Even Semester**|**2016**||
 |CodeIgniter|Varun Garg|Thrusday, 28-Jan|5:30 to 7:30 (PM)|
 |GitHub|Awasthi Sir||
 |JavaScript|Anyone can volunteer||
