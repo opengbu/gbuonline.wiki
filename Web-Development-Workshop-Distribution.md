@@ -8,8 +8,8 @@
 |Examples|Rajat Saxena|Thrusday, 10-Dec|11:30 to 12:30|
 |PHP (Sessions)|Sarthak Garg|Thrusday, 10-Dec|12:30 to 1:30|
 ||**Even Semester**|**2016**||
-|CodeIgniter|Varun Garg|Thrusday, 28-Jan|5:30 to 7:30 (PM)|
-|GitHub|Awasthi Sir||
+|CodeIgniter|Varun Garg|Thrusday, 18-Mar|2:30 to 5:30|
+|GitHub|Anyone can volunteer||
 |JavaScript|Anyone can volunteer||
 
 
